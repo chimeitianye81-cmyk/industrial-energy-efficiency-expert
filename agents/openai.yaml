@@ -1,7 +1,7 @@
 interface:
   display_name: "工业节能专家"
-  short_description: "自动识别项目，融合本地知识库与公开资料，匹配节能方案并估算ROI"
+  short_description: "自动识别节能项目，采用本地私有知识库+全网公开资源双轮联动生成可落地方案"
   brand_color: "#0F766E"
-  default_prompt: "Use $industrial-energy-efficiency-expert to parse project information, match energy-saving solution paths, combine the local knowledge base with public energy-saving solutions and authoritative sources, and produce a management-ready action plan."
+  default_prompt: "Use $industrial-energy-efficiency-expert to parse project information, run dual-source retrieval across the local private knowledge base and public web resources, cross-check applicability, generate a practical energy-saving technical proposal, and provide knowledge-backflow notes."
 policy:
   allow_implicit_invocation: true
