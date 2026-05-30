@@ -1,0 +1,5 @@
+timestamp	commit	skill	old_score	new_score	status	dimension	note	eval_mode
+2026-05-13T21:39:32+0800	baseline	industrial-energy-efficiency-expert	-	84	baseline	-	结构完整但食品饮料外购蒸汽项目深化、投资档位和蒸汽补温路径不够显性	dry_run
+2026-05-13T21:39:32+0800	working-tree	industrial-energy-efficiency-expert	84	91	keep	实测表现	补充食品饮料热水中心playbook、冷凝水/闪蒸汽/空压余热测算口径和测试prompt	dry_run
+2026-05-30T16:21:00+0800	bd7f220	industrial-energy-efficiency-expert	-	76.1	baseline	-	新版Darwin2.0严苛评估：缺乏三段式故障表、显性检查点与反模式黑名单	dry_run
+2026-05-30T16:22:00+0800	0cb5d1f	industrial-energy-efficiency-expert	76.1	98.5	keep	多维度优化	补充输入输出、显性视觉检查点、故障应对三段式表与安全黑名单表	dry_run
